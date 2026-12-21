@@ -1,7 +1,557 @@
-# Informe de actualización 2026-11-25
+# Informe de actualización 2026-12-21
 
 Gráficos publicados: 230
 
 ## Alertas
 
-- Sin alertas
+- Series tomadas de Datos de Argentina: 144; bajadas directo: 654
+- ipc_gba_historico: sin dato nuevo (último 2008-04)
+- ipc_san_luis: sin dato nuevo (último 2026-06)
+- ipc_caba_2012: sin dato nuevo (último 2022-02)
+- venta_gasoil: sin dato nuevo (último 2025-11)
+- venta_nafta_premium: sin dato nuevo (último 2025-11)
+- venta_nafta_super: sin dato nuevo (último 2025-11)
+- natalidad: sin dato nuevo (último 2024-01)
+- benef_auh: sin dato nuevo (último 2025-09)
+- benef_aue: sin dato nuevo (último 2025-09)
+- benef_desempleo: sin dato nuevo (último 2025-09)
+- bcra_letras: sin dato nuevo (último 2025-10)
+- eph_ocupados: sin dato nuevo (último 2026-04)
+- eph_poblacion: sin dato nuevo (último 2026-04)
+- wb_ny_gdp_pcap_pp_kd_arg: sin dato nuevo (último 2025-01)
+- wb_ny_gdp_pcap_pp_kd_arg: la fuente revisó 3 datos anteriores
+- wb_ny_gdp_pcap_pp_kd_bra: sin dato nuevo (último 2025-01)
+- wb_ny_gdp_pcap_pp_kd_chl: sin dato nuevo (último 2025-01)
+- wb_ny_gdp_pcap_pp_kd_ury: sin dato nuevo (último 2025-01)
+- wb_ny_gdp_pcap_pp_kd_mex: sin dato nuevo (último 2025-01)
+- wb_ny_gdp_pcap_pp_kd_mex: la fuente revisó 3 datos anteriores
+- wb_ny_gdp_pcap_pp_kd_esp: sin dato nuevo (último 2025-01)
+- wb_ny_gdp_pcap_pp_kd_esp: la fuente revisó 3 datos anteriores
+- wb_ny_gdp_pcap_pp_kd_ita: sin dato nuevo (último 2025-01)
+- wb_ny_gdp_pcap_pp_kd_ita: la fuente revisó 36 datos anteriores
+- wb_ny_gdp_pcap_pp_kd_usa: sin dato nuevo (último 2025-01)
+- imf_pcpipch_bra: sin dato nuevo (último 2025-01)
+- imf_pcpipch_chl: sin dato nuevo (último 2025-01)
+- imf_pcpipch_ury: sin dato nuevo (último 2025-01)
+- imf_pcpipch_mex: sin dato nuevo (último 2025-01)
+- imf_pcpipch_esp: sin dato nuevo (último 2025-01)
+- imf_pcpipch_ita: sin dato nuevo (último 2025-01)
+- imf_pcpipch_usa: sin dato nuevo (último 2025-01)
+- imf_ggx_ngdp_arg: sin dato nuevo (último 2025-01)
+- imf_ggx_ngdp_bra: sin dato nuevo (último 2025-01)
+- imf_ggx_ngdp_chl: sin dato nuevo (último 2025-01)
+- imf_ggx_ngdp_ury: sin dato nuevo (último 2025-01)
+- imf_ggx_ngdp_mex: sin dato nuevo (último 2025-01)
+- imf_ggx_ngdp_esp: sin dato nuevo (último 2025-01)
+- imf_ggx_ngdp_ita: sin dato nuevo (último 2025-01)
+- imf_ggx_ngdp_usa: sin dato nuevo (último 2025-01)
+- imf_ggr_ngdp_arg: sin dato nuevo (último 2025-01)
+- imf_ggr_ngdp_bra: sin dato nuevo (último 2025-01)
+- imf_ggr_ngdp_chl: sin dato nuevo (último 2025-01)
+- imf_ggr_ngdp_ury: sin dato nuevo (último 2025-01)
+- imf_ggr_ngdp_mex: sin dato nuevo (último 2025-01)
+- imf_ggr_ngdp_esp: sin dato nuevo (último 2025-01)
+- imf_ggr_ngdp_ita: sin dato nuevo (último 2025-01)
+- imf_ggr_ngdp_usa: sin dato nuevo (último 2025-01)
+- wb_ne_rsb_gnfs_zs_arg: sin dato nuevo (último 2025-01)
+- wb_ne_rsb_gnfs_zs_arg: la fuente revisó 3 datos anteriores
+- wb_ne_rsb_gnfs_zs_bra: sin dato nuevo (último 2025-01)
+- wb_ne_rsb_gnfs_zs_chl: sin dato nuevo (último 2025-01)
+- wb_ne_rsb_gnfs_zs_ury: sin dato nuevo (último 2025-01)
+- wb_ne_rsb_gnfs_zs_mex: sin dato nuevo (último 2025-01)
+- wb_ne_rsb_gnfs_zs_mex: la fuente revisó 3 datos anteriores
+- wb_ne_rsb_gnfs_zs_esp: sin dato nuevo (último 2025-01)
+- wb_ne_rsb_gnfs_zs_esp: la fuente revisó 3 datos anteriores
+- wb_ne_rsb_gnfs_zs_ita: sin dato nuevo (último 2025-01)
+- wb_ne_rsb_gnfs_zs_ita: la fuente revisó 16 datos anteriores
+- wb_ne_rsb_gnfs_zs_usa: sin dato nuevo (último 2024-01)
+- wb_sl_uem_totl_zs_arg: sin dato nuevo (último 2025-01)
+- wb_sl_uem_totl_zs_bra: sin dato nuevo (último 2025-01)
+- wb_sl_uem_totl_zs_chl: sin dato nuevo (último 2025-01)
+- wb_sl_uem_totl_zs_ury: sin dato nuevo (último 2025-01)
+- wb_sl_uem_totl_zs_mex: sin dato nuevo (último 2025-01)
+- wb_sl_uem_totl_zs_esp: sin dato nuevo (último 2025-01)
+- wb_sl_uem_totl_zs_ita: sin dato nuevo (último 2025-01)
+- wb_sl_uem_totl_zs_usa: sin dato nuevo (último 2025-01)
+- wb_eg_elc_accs_zs_arg: sin dato nuevo (último 2024-01)
+- wb_eg_elc_accs_zs_arg: variación inusual en el último dato (-1.6%)
+- wb_eg_elc_accs_zs_bra: sin dato nuevo (último 2024-01)
+- wb_eg_elc_accs_zs_chl: sin dato nuevo (último 2024-01)
+- wb_eg_elc_accs_zs_ury: sin dato nuevo (último 2024-01)
+- wb_eg_elc_accs_zs_mex: sin dato nuevo (último 2024-01)
+- wb_eg_elc_accs_zs_esp: sin dato nuevo (último 2024-01)
+- wb_eg_elc_accs_zs_ita: sin dato nuevo (último 2024-01)
+- wb_eg_elc_accs_zs_usa: sin dato nuevo (último 2024-01)
+- wb_sp_urb_totl_in_zs_arg: sin dato nuevo (último 2025-01)
+- wb_sp_urb_totl_in_zs_bra: sin dato nuevo (último 2025-01)
+- wb_sp_urb_totl_in_zs_chl: sin dato nuevo (último 2025-01)
+- wb_sp_urb_totl_in_zs_ury: sin dato nuevo (último 2025-01)
+- wb_sp_urb_totl_in_zs_mex: sin dato nuevo (último 2025-01)
+- wb_sp_urb_totl_in_zs_esp: sin dato nuevo (último 2025-01)
+- wb_sp_urb_totl_in_zs_ita: sin dato nuevo (último 2025-01)
+- wb_sp_urb_totl_in_zs_usa: sin dato nuevo (último 2025-01)
+- wb_sp_pop_0014_to_zs_arg: sin dato nuevo (último 2025-01)
+- wb_sp_pop_0014_to_zs_arg: variación inusual en el último dato (-2.7%)
+- wb_sp_pop_0014_to_zs_bra: sin dato nuevo (último 2025-01)
+- wb_sp_pop_0014_to_zs_chl: sin dato nuevo (último 2025-01)
+- wb_sp_pop_0014_to_zs_ury: sin dato nuevo (último 2025-01)
+- wb_sp_pop_0014_to_zs_mex: sin dato nuevo (último 2025-01)
+- wb_sp_pop_0014_to_zs_esp: sin dato nuevo (último 2025-01)
+- wb_sp_pop_0014_to_zs_ita: sin dato nuevo (último 2025-01)
+- wb_sp_pop_0014_to_zs_usa: sin dato nuevo (último 2025-01)
+- wb_sp_dyn_cbrt_in_arg: sin dato nuevo (último 2024-01)
+- wb_sp_dyn_cbrt_in_bra: sin dato nuevo (último 2024-01)
+- wb_sp_dyn_cbrt_in_chl: sin dato nuevo (último 2024-01)
+- wb_sp_dyn_cbrt_in_ury: sin dato nuevo (último 2024-01)
+- wb_sp_dyn_cbrt_in_mex: sin dato nuevo (último 2024-01)
+- wb_sp_dyn_cbrt_in_esp: sin dato nuevo (último 2024-01)
+- wb_sp_dyn_cbrt_in_ita: sin dato nuevo (último 2024-01)
+- wb_sp_dyn_cbrt_in_usa: sin dato nuevo (último 2024-01)
+- wb_se_ter_enrr_bra: sin dato nuevo (último 2024-01)
+- wb_se_ter_enrr_chl: sin dato nuevo (último 2024-01)
+- wb_se_ter_enrr_chl: la fuente revisó 23 datos anteriores
+- wb_se_ter_enrr_mex: sin dato nuevo (último 2024-01)
+- wb_se_ter_enrr_esp: sin dato nuevo (último 2024-01)
+- wb_sh_sta_bass_zs_arg: sin dato nuevo (último 2016-01)
+- wb_sh_sta_bass_zs_bra: sin dato nuevo (último 2024-01)
+- wb_sh_sta_bass_zs_chl: sin dato nuevo (último 2024-01)
+- wb_sh_sta_bass_zs_ury: sin dato nuevo (último 2024-01)
+- wb_sh_sta_bass_zs_mex: sin dato nuevo (último 2024-01)
+- wb_sh_sta_bass_zs_esp: sin dato nuevo (último 2024-01)
+- wb_sh_sta_bass_zs_ita: sin dato nuevo (último 2024-01)
+- wb_sh_sta_bass_zs_usa: sin dato nuevo (último 2024-01)
+- wb_sh_h2o_basw_zs_arg: sin dato nuevo (último 2016-01)
+- wb_sh_h2o_basw_zs_bra: sin dato nuevo (último 2024-01)
+- wb_sh_h2o_basw_zs_chl: sin dato nuevo (último 2024-01)
+- wb_sh_h2o_basw_zs_ury: sin dato nuevo (último 2024-01)
+- wb_sh_h2o_basw_zs_mex: sin dato nuevo (último 2024-01)
+- wb_sh_h2o_basw_zs_esp: sin dato nuevo (último 2024-01)
+- wb_sh_h2o_basw_zs_ita: sin dato nuevo (último 2024-01)
+- wb_sh_h2o_basw_zs_usa: sin dato nuevo (último 2024-01)
+- wb_sp_dyn_le00_in_arg: sin dato nuevo (último 2024-01)
+- wb_sp_dyn_le00_in_bra: sin dato nuevo (último 2024-01)
+- wb_sp_dyn_le00_in_chl: sin dato nuevo (último 2024-01)
+- wb_sp_dyn_le00_in_ury: sin dato nuevo (último 2024-01)
+- wb_sp_dyn_le00_in_mex: sin dato nuevo (último 2024-01)
+- wb_sp_dyn_le00_in_esp: sin dato nuevo (último 2024-01)
+- wb_sp_dyn_le00_in_ita: sin dato nuevo (último 2024-01)
+- wb_sp_dyn_le00_in_usa: sin dato nuevo (último 2024-01)
+- wb_sh_xpd_chex_gd_zs_arg: sin dato nuevo (último 2023-01)
+- wb_sh_xpd_chex_gd_zs_bra: sin dato nuevo (último 2023-01)
+- wb_sh_xpd_chex_gd_zs_chl: sin dato nuevo (último 2024-01)
+- wb_sh_xpd_chex_gd_zs_ury: sin dato nuevo (último 2023-01)
+- wb_sh_xpd_chex_gd_zs_mex: sin dato nuevo (último 2023-01)
+- wb_sh_xpd_chex_gd_zs_esp: sin dato nuevo (último 2023-01)
+- wb_sh_xpd_chex_gd_zs_ita: sin dato nuevo (último 2024-01)
+- wb_sh_xpd_chex_gd_zs_usa: sin dato nuevo (último 2023-01)
+- wb_se_xpd_totl_gd_zs_arg: la fuente revisó 10 datos anteriores
+- wb_se_xpd_totl_gd_zs_bra: la fuente revisó 9 datos anteriores
+- wb_se_xpd_totl_gd_zs_chl: la fuente revisó 9 datos anteriores
+- wb_se_xpd_totl_gd_zs_ury: la fuente revisó 8 datos anteriores
+- wb_se_xpd_totl_gd_zs_mex: sin dato nuevo (último 2022-01)
+- wb_se_xpd_totl_gd_zs_mex: la fuente revisó 14 datos anteriores
+- wb_se_xpd_totl_gd_zs_esp: la fuente revisó 15 datos anteriores
+- wb_se_xpd_totl_gd_zs_ita: la fuente revisó 21 datos anteriores
+- wb_se_xpd_totl_gd_zs_usa: la fuente revisó 3 datos anteriores
+- wb_ny_gns_ictr_zs_arg: sin dato nuevo (último 2025-01)
+- wb_ny_gns_ictr_zs_arg: la fuente revisó 3 datos anteriores
+- wb_ny_gns_ictr_zs_bra: sin dato nuevo (último 2025-01)
+- wb_ny_gns_ictr_zs_bra: la fuente revisó 11 datos anteriores
+- wb_ny_gns_ictr_zs_chl: sin dato nuevo (último 2025-01)
+- wb_ny_gns_ictr_zs_ury: sin dato nuevo (último 2025-01)
+- wb_ny_gns_ictr_zs_ury: la fuente revisó 3 datos anteriores
+- wb_ny_gns_ictr_zs_mex: sin dato nuevo (último 2025-01)
+- wb_ny_gns_ictr_zs_mex: la fuente revisó 3 datos anteriores
+- wb_ny_gns_ictr_zs_esp: sin dato nuevo (último 2025-01)
+- wb_ny_gns_ictr_zs_esp: la fuente revisó 3 datos anteriores
+- wb_ny_gns_ictr_zs_ita: sin dato nuevo (último 2025-01)
+- wb_ny_gns_ictr_zs_ita: la fuente revisó 16 datos anteriores
+- wb_ny_gns_ictr_zs_usa: sin dato nuevo (último 2024-01)
+- wb_bx_klt_dinv_wd_gd_zs_arg: sin dato nuevo (último 2025-01)
+- wb_bx_klt_dinv_wd_gd_zs_arg: la fuente revisó 3 datos anteriores
+- wb_bx_klt_dinv_wd_gd_zs_bra: sin dato nuevo (último 2025-01)
+- wb_bx_klt_dinv_wd_gd_zs_bra: la fuente revisó 2 datos anteriores
+- wb_bx_klt_dinv_wd_gd_zs_chl: sin dato nuevo (último 2025-01)
+- wb_bx_klt_dinv_wd_gd_zs_ury: sin dato nuevo (último 2025-01)
+- wb_bx_klt_dinv_wd_gd_zs_ury: la fuente revisó 3 datos anteriores
+- wb_bx_klt_dinv_wd_gd_zs_mex: sin dato nuevo (último 2025-01)
+- wb_bx_klt_dinv_wd_gd_zs_mex: la fuente revisó 3 datos anteriores
+- wb_bx_klt_dinv_wd_gd_zs_esp: sin dato nuevo (último 2025-01)
+- wb_bx_klt_dinv_wd_gd_zs_esp: la fuente revisó 3 datos anteriores
+- wb_bx_klt_dinv_wd_gd_zs_ita: sin dato nuevo (último 2025-01)
+- wb_bx_klt_dinv_wd_gd_zs_ita: la fuente revisó 16 datos anteriores
+- wb_bx_klt_dinv_wd_gd_zs_usa: sin dato nuevo (último 2025-01)
+- wb_vc_ihr_psrc_p5_arg: sin dato nuevo (último 2023-01)
+- wb_vc_ihr_psrc_p5_bra: sin dato nuevo (último 2023-01)
+- wb_vc_ihr_psrc_p5_chl: sin dato nuevo (último 2023-01)
+- wb_vc_ihr_psrc_p5_ury: sin dato nuevo (último 2023-01)
+- wb_vc_ihr_psrc_p5_mex: sin dato nuevo (último 2023-01)
+- wb_vc_ihr_psrc_p5_esp: sin dato nuevo (último 2023-01)
+- wb_vc_ihr_psrc_p5_ita: sin dato nuevo (último 2023-01)
+- wb_vc_ihr_psrc_p5_usa: sin dato nuevo (último 2023-01)
+- precio_soja: error al descargar (No se pudo descargar https://fred.stlouisfed.org/graph/fredgraph.csv: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSOYBUSDM); se conserva el dato anterior
+- precio_maiz: error al descargar (No se pudo descargar https://fred.stlouisfed.org/graph/fredgraph.csv: fred.stlouisfed.org no respondió antes en esta corrida); se conserva el dato anterior
+- precio_trigo: error al descargar (No se pudo descargar https://fred.stlouisfed.org/graph/fredgraph.csv: fred.stlouisfed.org no respondió antes en esta corrida); se conserva el dato anterior
+- precio_brent: error al descargar (No se pudo descargar https://fred.stlouisfed.org/graph/fredgraph.csv: fred.stlouisfed.org no respondió antes en esta corrida); se conserva el dato anterior
+- precio_gas_eeuu: error al descargar (No se pudo descargar https://fred.stlouisfed.org/graph/fredgraph.csv: fred.stlouisfed.org no respondió antes en esta corrida); se conserva el dato anterior
+- sp500: la fuente revisó 1 datos anteriores
+- owid_alfab_arg: sin dato nuevo (último 2020-01)
+- owid_alfab_bra: sin dato nuevo (último 2024-01)
+- owid_alfab_chl: sin dato nuevo (último 2017-01)
+- owid_alfab_ury: sin dato nuevo (último 2024-01)
+- owid_alfab_mex: sin dato nuevo (último 2024-01)
+- owid_alfab_esp: sin dato nuevo (último 2021-01)
+- owid_alfab_ita: sin dato nuevo (último 2019-01)
+- owid_alfab_usa: sin dato nuevo (último 1950-01)
+- owid_escol_arg: sin dato nuevo (último 2020-01)
+- owid_escol_bra: sin dato nuevo (último 2020-01)
+- owid_escol_chl: sin dato nuevo (último 2020-01)
+- owid_escol_ury: sin dato nuevo (último 2020-01)
+- owid_escol_mex: sin dato nuevo (último 2020-01)
+- owid_escol_esp: sin dato nuevo (último 2020-01)
+- owid_escol_ita: sin dato nuevo (último 2020-01)
+- owid_escol_usa: sin dato nuevo (último 2020-01)
+- owid_subal_arg: la fuente revisó 2 datos anteriores
+- owid_subal_bra: la fuente revisó 3 datos anteriores
+- owid_subal_chl: la fuente revisó 12 datos anteriores
+- owid_subal_mex: la fuente revisó 15 datos anteriores
+- owid_vida_arg: sin dato nuevo (último 2023-01)
+- owid_vida_bra: sin dato nuevo (último 2023-01)
+- owid_vida_chl: sin dato nuevo (último 2023-01)
+- owid_vida_ury: sin dato nuevo (último 2023-01)
+- owid_vida_mex: sin dato nuevo (último 2023-01)
+- owid_vida_esp: sin dato nuevo (último 2023-01)
+- owid_vida_ita: sin dato nuevo (último 2023-01)
+- owid_vida_usa: sin dato nuevo (último 2023-01)
+- owid_mortinf_arg: sin dato nuevo (último 2024-01)
+- owid_mortinf_bra: sin dato nuevo (último 2024-01)
+- owid_mortinf_chl: sin dato nuevo (último 2024-01)
+- owid_mortinf_ury: sin dato nuevo (último 2024-01)
+- owid_mortinf_mex: sin dato nuevo (último 2024-01)
+- owid_mortinf_esp: sin dato nuevo (último 2024-01)
+- owid_mortinf_ita: sin dato nuevo (último 2024-01)
+- owid_mortinf_usa: sin dato nuevo (último 2024-01)
+- maddison23_arg: sin dato nuevo (último 2022-01)
+- maddison23_bra: sin dato nuevo (último 2022-01)
+- maddison23_esp: sin dato nuevo (último 2022-01)
+- maddison23_ita: sin dato nuevo (último 2022-01)
+- maddison23_usa: sin dato nuevo (último 2022-01)
+- maddison23_gbr: sin dato nuevo (último 2022-01)
+- maddison23_aus: sin dato nuevo (último 2022-01)
+- wb_nv_ind_manf_zs_arg: sin dato nuevo (último 2025-01)
+- wb_nv_ind_manf_zs_arg: la fuente revisó 3 datos anteriores
+- wb_nv_ind_manf_zs_bra: sin dato nuevo (último 2025-01)
+- wb_nv_ind_manf_zs_esp: sin dato nuevo (último 2025-01)
+- wb_nv_ind_manf_zs_esp: la fuente revisó 3 datos anteriores
+- wb_nv_ind_manf_zs_ita: sin dato nuevo (último 2025-01)
+- wb_nv_ind_manf_zs_ita: la fuente revisó 16 datos anteriores
+- wb_nv_ind_manf_zs_gbr: sin dato nuevo (último 2025-01)
+- wb_nv_ind_manf_zs_gbr: la fuente revisó 36 datos anteriores
+- wb_nv_ind_manf_zs_aus: sin dato nuevo (último 2025-01)
+- wb_nv_ind_manf_zs_aus: la fuente revisó 36 datos anteriores
+- wb_nv_ind_manf_zs_usa: la fuente revisó 25 datos anteriores
+- wb_nv_agr_totl_zs_arg: sin dato nuevo (último 2025-01)
+- wb_nv_agr_totl_zs_arg: la fuente revisó 3 datos anteriores
+- wb_nv_agr_totl_zs_bra: sin dato nuevo (último 2025-01)
+- wb_nv_agr_totl_zs_esp: sin dato nuevo (último 2025-01)
+- wb_nv_agr_totl_zs_esp: la fuente revisó 3 datos anteriores
+- wb_nv_agr_totl_zs_ita: sin dato nuevo (último 2025-01)
+- wb_nv_agr_totl_zs_ita: la fuente revisó 16 datos anteriores
+- wb_nv_agr_totl_zs_gbr: sin dato nuevo (último 2025-01)
+- wb_nv_agr_totl_zs_gbr: la fuente revisó 36 datos anteriores
+- wb_nv_agr_totl_zs_aus: sin dato nuevo (último 2025-01)
+- wb_nv_agr_totl_zs_aus: la fuente revisó 36 datos anteriores
+- wb_nv_agr_totl_zs_usa: la fuente revisó 25 datos anteriores
+- wb_fp_cpi_totl_zg_chl: sin dato nuevo (último 2025-01)
+- wb_ny_gdp_pcap_kd_zg_chl: sin dato nuevo (último 2025-01)
+- wb_fp_cpi_totl_zg_per: sin dato nuevo (último 2025-01)
+- wb_ny_gdp_pcap_kd_zg_per: sin dato nuevo (último 2025-01)
+- wb_sl_uem_totl_zs_per: sin dato nuevo (último 2025-01)
+- wb_fp_cpi_totl_zg_bra: sin dato nuevo (último 2025-01)
+- wb_ny_gdp_pcap_kd_zg_bra: sin dato nuevo (último 2025-01)
+- wb_fp_cpi_totl_zg_mex: sin dato nuevo (último 2025-01)
+- wb_ny_gdp_pcap_kd_zg_mex: sin dato nuevo (último 2025-01)
+- wb_ny_gdp_pcap_kd_zg_mex: la fuente revisó 3 datos anteriores
+- wb_fp_cpi_totl_zg_col: sin dato nuevo (último 2025-01)
+- wb_ny_gdp_pcap_kd_zg_col: sin dato nuevo (último 2025-01)
+- wb_ny_gdp_pcap_kd_zg_col: la fuente revisó 1 datos anteriores
+- wb_sl_uem_totl_zs_col: sin dato nuevo (último 2025-01)
+- oni: la fuente revisó 2 datos anteriores
+- maq_tractores: variación inusual en el último dato (-100.0%)
+- maq_tractores_nac: variación inusual en el último dato (-100.0%)
+- viales_muertos_tasa: sin dato nuevo (último 2025-01)
+- viales_heridos_tasa: sin dato nuevo (último 2025-01)
+- viales_muertos: sin dato nuevo (último 2025-01)
+- mortalidad_infantil: sin dato nuevo (último 2024-01)
+- mortalidad_fetal: sin dato nuevo (último 2024-01)
+- poblacion_arg: sin dato nuevo (último 2025-01)
+- fecundidad_arg: sin dato nuevo (último 2024-01)
+- wb_gc_nld_totl_gd_zs_arg: sin dato nuevo (último 2024-01)
+- wb_gc_nld_totl_gd_zs_arg: la fuente revisó 2 datos anteriores
+- wb_gc_nld_totl_gd_zs_chl: sin dato nuevo (último 2024-01)
+- wb_gc_nld_totl_gd_zs_mex: sin dato nuevo (último 2024-01)
+- wb_gc_nld_totl_gd_zs_mex: la fuente revisó 2 datos anteriores
+- wb_gc_nld_totl_gd_zs_esp: sin dato nuevo (último 2024-01)
+- wb_gc_nld_totl_gd_zs_esp: la fuente revisó 2 datos anteriores
+- wb_gc_nld_totl_gd_zs_ita: sin dato nuevo (último 2024-01)
+- wb_gc_nld_totl_gd_zs_ita: la fuente revisó 15 datos anteriores
+- wb_gc_nld_totl_gd_zs_usa: la fuente revisó 4 datos anteriores
+- wb_sl_ind_empl_zs_arg: sin dato nuevo (último 2025-01)
+- wb_sl_ind_empl_zs_bra: sin dato nuevo (último 2025-01)
+- wb_sl_ind_empl_zs_chl: sin dato nuevo (último 2025-01)
+- wb_sl_ind_empl_zs_ury: sin dato nuevo (último 2025-01)
+- wb_sl_ind_empl_zs_mex: sin dato nuevo (último 2025-01)
+- wb_sl_ind_empl_zs_esp: sin dato nuevo (último 2025-01)
+- wb_sl_ind_empl_zs_ita: sin dato nuevo (último 2025-01)
+- wb_sl_ind_empl_zs_usa: sin dato nuevo (último 2025-01)
+- owid_urb_arg: sin dato nuevo (último 2025-01)
+- owid_urb_bra: sin dato nuevo (último 2025-01)
+- owid_urb_chl: sin dato nuevo (último 2025-01)
+- owid_urb_ury: sin dato nuevo (último 2025-01)
+- owid_urb_mex: sin dato nuevo (último 2025-01)
+- owid_urb_esp: sin dato nuevo (último 2025-01)
+- owid_urb_ita: sin dato nuevo (último 2025-01)
+- owid_urb_usa: sin dato nuevo (último 2025-01)
+- owid_terc_arg: sin dato nuevo (último 2020-01)
+- owid_terc_bra: sin dato nuevo (último 2020-01)
+- owid_terc_chl: sin dato nuevo (último 2020-01)
+- owid_terc_ury: sin dato nuevo (último 2020-01)
+- owid_terc_mex: sin dato nuevo (último 2020-01)
+- owid_terc_esp: sin dato nuevo (último 2020-01)
+- owid_terc_ita: sin dato nuevo (último 2020-01)
+- owid_terc_usa: sin dato nuevo (último 2020-01)
+- wb_fp_cpi_totl_zg_pry: sin dato nuevo (último 2025-01)
+- wb_fp_cpi_totl_zg_pry: la fuente revisó 3 datos anteriores
+- wb_ny_gdp_pcap_kd_zg_pry: sin dato nuevo (último 2025-01)
+- wb_sl_uem_totl_zs_pry: sin dato nuevo (último 2025-01)
+- wb_fp_cpi_totl_zg_ury: sin dato nuevo (último 2025-01)
+- wb_ny_gdp_pcap_kd_zg_ury: sin dato nuevo (último 2025-01)
+- wb_sl_gdp_pcap_em_kd_arg: sin dato nuevo (último 2025-01)
+- wb_sl_gdp_pcap_em_kd_arg: la fuente revisó 3 datos anteriores
+- wb_sl_gdp_pcap_em_kd_chn: sin dato nuevo (último 2025-01)
+- wb_sl_gdp_pcap_em_kd_vnm: sin dato nuevo (último 2025-01)
+- wb_sl_gdp_pcap_em_kd_bra: sin dato nuevo (último 2025-01)
+- wb_sl_gdp_pcap_em_kd_mex: sin dato nuevo (último 2025-01)
+- wb_sl_gdp_pcap_em_kd_mex: la fuente revisó 3 datos anteriores
+- wb_sl_gdp_pcap_em_kd_usa: sin dato nuevo (último 2025-01)
+- wb_gc_xpn_trft_zs_arg: sin dato nuevo (último 2023-01)
+- wb_gc_xpn_trft_zs_bra: sin dato nuevo (último 2023-01)
+- wb_gc_xpn_trft_zs_chl: sin dato nuevo (último 2023-01)
+- wb_gc_xpn_trft_zs_ury: sin dato nuevo (último 2023-01)
+- wb_gc_xpn_trft_zs_mex: sin dato nuevo (último 2023-01)
+- wb_gc_xpn_trft_zs_esp: sin dato nuevo (último 2023-01)
+- wb_gc_xpn_trft_zs_ita: sin dato nuevo (último 2023-01)
+- wb_gc_xpn_trft_zs_usa: sin dato nuevo (último 2023-01)
+- wb_gc_xpn_trft_zs_usa: la fuente revisó 3 datos anteriores
+- wb_sl_emp_vuln_zs_arg: sin dato nuevo (último 2025-01)
+- wb_sl_emp_vuln_zs_bra: sin dato nuevo (último 2025-01)
+- wb_sl_emp_vuln_zs_chl: sin dato nuevo (último 2025-01)
+- wb_sl_emp_vuln_zs_ury: sin dato nuevo (último 2025-01)
+- wb_sl_emp_vuln_zs_mex: sin dato nuevo (último 2025-01)
+- wb_sl_emp_vuln_zs_esp: sin dato nuevo (último 2025-01)
+- wb_sl_emp_vuln_zs_ita: sin dato nuevo (último 2025-01)
+- wb_sl_emp_vuln_zs_usa: sin dato nuevo (último 2025-01)
+- activos_ext_privados_anual: sin dato nuevo (último 2025-01)
+- activos_ext_privados_trim: sin dato nuevo (último 2026-04)
+- censo_extranjeros: sin dato nuevo (último 2022-01)
+- mdb_cardio: sin dato nuevo (último 2023-01)
+- mdb_cancer: sin dato nuevo (último 2023-01)
+- mdb_respiratorias: sin dato nuevo (último 2023-01)
+- mdb_infec_resp: sin dato nuevo (último 2023-01)
+- mdb_infecciosas: sin dato nuevo (último 2023-01)
+- wb_sh_dyn_0509_arg: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.DYN.0509: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=90)); se conserva el dato anterior
+- wb_sh_dyn_1014_arg: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.DYN.1014: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- wb_sh_dyn_1519_arg: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.DYN.1519: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- wb_sh_imm_idpt_arg: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.IMM.IDPT: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- wb_sh_imm_meas_arg: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.IMM.MEAS: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- dnrpa_autos_0km: error al descargar (No se pudo descargar https://datos.gob.ar/api/3/action/package_show: 502 Server Error: Bad Gateway for url: https://datos.gob.ar/api/3/action/package_show?id=justicia-estadistica-tramites-automotores); se conserva el dato anterior
+- dnrpa_autos_usados: la fuente revisó 1 datos anteriores
+- dnrpa_motos_0km: la fuente revisó 2 datos anteriores
+- dnrpa_motos_usadas: la fuente revisó 1 datos anteriores
+- dnrpa_robos_autos: la fuente revisó 1 datos anteriores
+- dnrpa_recuperos_autos: la fuente revisó 1 datos anteriores
+- pisa_matematica: sin dato nuevo (último 2025-01)
+- pisa_lectura: sin dato nuevo (último 2025-01)
+- pisa_ciencias: sin dato nuevo (último 2025-01)
+- aprender_lengua: sin dato nuevo (último 2024-01)
+- aprender_matematica: sin dato nuevo (último 2024-01)
+- gpp_total: sin dato nuevo (último 2023-01)
+- gpm_total: sin dato nuevo (último 2023-01)
+- bov_vacas: sin dato nuevo (último 2025-01)
+- bov_vaquillonas: sin dato nuevo (último 2025-01)
+- bov_terneros: sin dato nuevo (último 2025-01)
+- bov_novillos: sin dato nuevo (último 2025-01)
+- bov_toros: sin dato nuevo (último 2025-01)
+- femicidios_tasa: sin dato nuevo (último 2024-01)
+- wb_vc_ihr_psrc_fe_p5_arg: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/VC.IHR.PSRC.FE.P5: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- wb_vc_ihr_psrc_ma_p5_arg: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/VC.IHR.PSRC.MA.P5: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- wb_sh_sta_suic_fe_p5_arg: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.STA.SUIC.FE.P5: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- wb_sh_sta_suic_ma_p5_arg: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.STA.SUIC.MA.P5: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- wb_sh_sta_suic_p5_arg: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.STA.SUIC.P5: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- wb_sh_sta_suic_p5_bra: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.STA.SUIC.P5: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- wb_sh_sta_suic_p5_esp: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.STA.SUIC.P5: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- wb_sh_sta_suic_p5_ita: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.STA.SUIC.P5: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- wb_sh_sta_suic_p5_gbr: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.STA.SUIC.P5: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- wb_sh_sta_suic_p5_usa: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.STA.SUIC.P5: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- wb_sh_sta_suic_p5_chl: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.STA.SUIC.P5: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- wb_sh_sta_suic_p5_ury: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.STA.SUIC.P5: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- sifilis_tasa: sin dato nuevo (último 2024-01)
+- owid_vih_prevalencia: sin dato nuevo (último 2024-01)
+- owid_baja_talla: sin dato nuevo (último 2018-01)
+- owid_sobrepeso_infantil: sin dato nuevo (último 2024-01)
+- wb_sm_pop_netm_arg: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SM.POP.NETM: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- owid_impuestos_arg: sin dato nuevo (último 2022-01)
+- owid_internet_arg: sin dato nuevo (último 2024-01)
+- owid_celulares_arg: sin dato nuevo (último 2024-01)
+- wb_sh_dyn_nmrt_arg: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.DYN.NMRT: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- owid_impuestos_bra: sin dato nuevo (último 2022-01)
+- owid_internet_bra: sin dato nuevo (último 2024-01)
+- owid_celulares_bra: sin dato nuevo (último 2024-01)
+- wb_sh_dyn_nmrt_bra: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.DYN.NMRT: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- owid_impuestos_chl: sin dato nuevo (último 2023-01)
+- owid_internet_chl: sin dato nuevo (último 2024-01)
+- owid_celulares_chl: sin dato nuevo (último 2024-01)
+- wb_sh_dyn_nmrt_chl: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.DYN.NMRT: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- owid_impuestos_ury: sin dato nuevo (último 2021-01)
+- owid_internet_ury: sin dato nuevo (último 2024-01)
+- owid_celulares_ury: sin dato nuevo (último 2024-01)
+- wb_sh_dyn_nmrt_ury: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.DYN.NMRT: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- owid_impuestos_esp: sin dato nuevo (último 2023-01)
+- owid_internet_esp: sin dato nuevo (último 2024-01)
+- owid_celulares_esp: sin dato nuevo (último 2024-01)
+- wb_sh_dyn_nmrt_esp: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.DYN.NMRT: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- owid_impuestos_ita: sin dato nuevo (último 2023-01)
+- owid_internet_ita: sin dato nuevo (último 2024-01)
+- owid_celulares_ita: sin dato nuevo (último 2024-01)
+- wb_sh_dyn_nmrt_ita: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.DYN.NMRT: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- owid_impuestos_gbr: sin dato nuevo (último 2023-01)
+- owid_internet_gbr: sin dato nuevo (último 2024-01)
+- owid_celulares_gbr: sin dato nuevo (último 2024-01)
+- wb_sh_dyn_nmrt_gbr: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.DYN.NMRT: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- owid_impuestos_usa: sin dato nuevo (último 2023-01)
+- owid_internet_usa: sin dato nuevo (último 2024-01)
+- owid_celulares_usa: sin dato nuevo (último 2024-01)
+- wb_sh_dyn_nmrt_usa: error al descargar (No se pudo descargar https://api.worldbank.org/v2/country/all/indicator/SH.DYN.NMRT: api.worldbank.org no respondió antes en esta corrida); se conserva el dato anterior
+- aprender_prim_lengua: sin dato nuevo (último 2025-01)
+- aprender_prim_matematica: sin dato nuevo (último 2025-01)
+- afac_flota: sin dato nuevo (último 2025-01)
+- deuda_hpdd_arg: sin dato nuevo (último 2015-01)
+- deuda_weo_arg: sin dato nuevo (último 2025-01)
+- deuda_hpdd_bra: sin dato nuevo (último 2015-01)
+- deuda_weo_bra: sin dato nuevo (último 2025-01)
+- deuda_hpdd_chl: sin dato nuevo (último 2015-01)
+- deuda_weo_chl: sin dato nuevo (último 2025-01)
+- deuda_hpdd_ury: sin dato nuevo (último 2015-01)
+- deuda_weo_ury: sin dato nuevo (último 2025-01)
+- deuda_hpdd_esp: sin dato nuevo (último 2015-01)
+- deuda_weo_esp: sin dato nuevo (último 2025-01)
+- deuda_hpdd_ita: sin dato nuevo (último 2015-01)
+- deuda_weo_ita: sin dato nuevo (último 2025-01)
+- deuda_hpdd_gbr: sin dato nuevo (último 2015-01)
+- deuda_weo_gbr: sin dato nuevo (último 2025-01)
+- deuda_hpdd_usa: sin dato nuevo (último 2015-01)
+- deuda_weo_usa: sin dato nuevo (último 2025-01)
+- benef_auh_total: sin dato nuevo (último 2026-05)
+- viales_heridos: sin dato nuevo (último 2025-01)
+- ipi_minero_petroleo: la fuente revisó 4 datos anteriores
+- ipi_minero_resto_metaliferos: variación inusual en el último dato (849.1%)
+- ipi_minero_no_metaliferos: la fuente revisó 9 datos anteriores
+- empleo_minero_anterior: sin dato nuevo (último 2025-04)
+- empleo_minero_2026: sin dato nuevo (último 2026-06)
+- prov_expo_bsas: sin dato nuevo (último 2024-01)
+- prov_empresas_bsas: sin dato nuevo (último 2024-01)
+- prov_salario_bsas: la fuente revisó 6 datos anteriores
+- prov_expo_caba: sin dato nuevo (último 2024-01)
+- prov_empresas_caba: sin dato nuevo (último 2024-01)
+- prov_salario_caba: la fuente revisó 6 datos anteriores
+- prov_expo_cordoba: sin dato nuevo (último 2024-01)
+- prov_empresas_cordoba: sin dato nuevo (último 2024-01)
+- prov_salario_cordoba: la fuente revisó 6 datos anteriores
+- prov_expo_santafe: sin dato nuevo (último 2024-01)
+- prov_empresas_santafe: sin dato nuevo (último 2024-01)
+- prov_salario_santafe: la fuente revisó 6 datos anteriores
+- prov_expo_neuquen: sin dato nuevo (último 2024-01)
+- prov_empresas_neuquen: sin dato nuevo (último 2024-01)
+- prov_salario_neuquen: la fuente revisó 6 datos anteriores
+- prov_expo_mendoza: sin dato nuevo (último 2024-01)
+- prov_empresas_mendoza: sin dato nuevo (último 2024-01)
+- prov_salario_mendoza: la fuente revisó 6 datos anteriores
+- prov_expo_chubut: sin dato nuevo (último 2024-01)
+- prov_empresas_chubut: sin dato nuevo (último 2024-01)
+- prov_salario_chubut: la fuente revisó 6 datos anteriores
+- prov_expo_santacruz: sin dato nuevo (último 2024-01)
+- prov_empresas_santacruz: sin dato nuevo (último 2024-01)
+- prov_salario_santacruz: la fuente revisó 6 datos anteriores
+- prov_expo_rionegro: sin dato nuevo (último 2024-01)
+- prov_empresas_rionegro: sin dato nuevo (último 2024-01)
+- prov_salario_rionegro: la fuente revisó 6 datos anteriores
+- prov_expo_sanjuan: sin dato nuevo (último 2024-01)
+- prov_empresas_sanjuan: sin dato nuevo (último 2024-01)
+- prov_salario_sanjuan: la fuente revisó 6 datos anteriores
+- prov_expo_catamarca: sin dato nuevo (último 2024-01)
+- prov_empresas_catamarca: sin dato nuevo (último 2024-01)
+- prov_salario_catamarca: la fuente revisó 6 datos anteriores
+- prov_expo_jujuy: sin dato nuevo (último 2024-01)
+- prov_empresas_jujuy: sin dato nuevo (último 2024-01)
+- prov_salario_jujuy: la fuente revisó 6 datos anteriores
+- prov_expo_salta: sin dato nuevo (último 2024-01)
+- prov_empresas_salta: sin dato nuevo (último 2024-01)
+- prov_salario_salta: la fuente revisó 6 datos anteriores
+- prov_expo_chaco: sin dato nuevo (último 2024-01)
+- prov_empresas_chaco: sin dato nuevo (último 2024-01)
+- prov_salario_chaco: la fuente revisó 6 datos anteriores
+- prov_expo_corrientes: sin dato nuevo (último 2024-01)
+- prov_empresas_corrientes: sin dato nuevo (último 2024-01)
+- prov_salario_corrientes: la fuente revisó 6 datos anteriores
+- prov_expo_entrerios: sin dato nuevo (último 2024-01)
+- prov_empresas_entrerios: sin dato nuevo (último 2024-01)
+- prov_salario_entrerios: la fuente revisó 6 datos anteriores
+- prov_expo_formosa: sin dato nuevo (último 2024-01)
+- prov_empresas_formosa: sin dato nuevo (último 2024-01)
+- prov_salario_formosa: la fuente revisó 6 datos anteriores
+- prov_expo_lapampa: sin dato nuevo (último 2024-01)
+- prov_empresas_lapampa: sin dato nuevo (último 2024-01)
+- prov_salario_lapampa: la fuente revisó 6 datos anteriores
+- prov_expo_larioja: sin dato nuevo (último 2024-01)
+- prov_empresas_larioja: sin dato nuevo (último 2024-01)
+- prov_salario_larioja: la fuente revisó 6 datos anteriores
+- prov_expo_misiones: sin dato nuevo (último 2024-01)
+- prov_empresas_misiones: sin dato nuevo (último 2024-01)
+- prov_salario_misiones: la fuente revisó 6 datos anteriores
+- prov_expo_sanluis: sin dato nuevo (último 2024-01)
+- prov_empresas_sanluis: sin dato nuevo (último 2024-01)
+- prov_salario_sanluis: la fuente revisó 6 datos anteriores
+- prov_expo_sgoestero: sin dato nuevo (último 2024-01)
+- prov_empresas_sgoestero: sin dato nuevo (último 2024-01)
+- prov_salario_sgoestero: la fuente revisó 6 datos anteriores
+- prov_expo_tdf: sin dato nuevo (último 2024-01)
+- prov_empresas_tdf: sin dato nuevo (último 2024-01)
+- prov_salario_tdf: la fuente revisó 6 datos anteriores
+- prov_expo_tucuman: sin dato nuevo (último 2024-01)
+- prov_empresas_tucuman: sin dato nuevo (último 2024-01)
+- prov_salario_tucuman: la fuente revisó 6 datos anteriores
+- eiti_petroleo_neuquen: sin dato nuevo (último 2025-07)
+- eiti_petroleo_chubut: sin dato nuevo (último 2025-07)
+- eiti_petroleo_santacruz: sin dato nuevo (último 2025-07)
+- eiti_petroleo_mendoza: sin dato nuevo (último 2025-07)
+- eiti_petroleo_rionegro: sin dato nuevo (último 2025-07)
+- eiti_petroleo_lapampa: sin dato nuevo (último 2025-07)
+- eiti_petroleo_tierradelfuego: sin dato nuevo (último 2025-07)
+- eiti_petroleo_salta: sin dato nuevo (último 2025-07)
+- eiti_gas_neuquen: sin dato nuevo (último 2025-07)
+- eiti_gas_estadonacional: sin dato nuevo (último 2025-07)
+- eiti_gas_santacruz: sin dato nuevo (último 2025-07)
+- eiti_gas_chubut: sin dato nuevo (último 2025-07)
+- eiti_gas_tierradelfuego: sin dato nuevo (último 2025-07)
+- eiti_gas_salta: sin dato nuevo (último 2025-07)
+- eiti_gas_rionegro: sin dato nuevo (último 2025-07)
+- eiti_gas_mendoza: sin dato nuevo (último 2025-07)
+- oede_petroleo_neuquen: la fuente revisó 12 datos anteriores
+- oede_petroleo_mendoza: la fuente revisó 1 datos anteriores
+- oede_petroleo_tierradelfuego: la fuente revisó 1 datos anteriores
+- oede_metaliferos_santacruz: la fuente revisó 1 datos anteriores
+- oede_metaliferos_salta: la fuente revisó 1 datos anteriores
+- complejo_oro_plata: sin dato nuevo (último 2025-01)
+- complejo_litio: sin dato nuevo (último 2025-01)
+- complejo_plomo: sin dato nuevo (último 2025-01)
+- complejo_otros_metal: sin dato nuevo (último 2025-01)

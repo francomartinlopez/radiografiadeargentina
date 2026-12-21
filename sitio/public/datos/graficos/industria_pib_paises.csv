@@ -57,9 +57,9 @@ Argentina,2019-01-01,13.540839,observado
 Argentina,2020-01-01,14.59053,observado
 Argentina,2021-01-01,15.558417,observado
 Argentina,2022-01-01,16.416569,observado
-Argentina,2023-01-01,16.52555,observado
-Argentina,2024-01-01,15.185046,observado
-Argentina,2025-01-01,13.583657,observado
+Argentina,2023-01-01,16.429082,observado
+Argentina,2024-01-01,15.103885,observado
+Argentina,2025-01-01,13.42619,observado
 Brasil,1979-01-01,46.131373,observado
 Brasil,1980-01-01,21.98627,observado
 Brasil,1981-01-01,34.352402,observado
@@ -135,9 +135,9 @@ España,2019-01-01,10.696732,observado
 España,2020-01-01,10.853213,observado
 España,2021-01-01,11.256085,observado
 España,2022-01-01,11.027988,observado
-España,2023-01-01,10.951013,observado
-España,2024-01-01,10.84443,observado
-España,2025-01-01,10.596556,observado
+España,2023-01-01,10.951448,observado
+España,2024-01-01,10.800907,observado
+España,2025-01-01,10.578623,observado
 Italia,1990-01-01,20.222078,observado
 Italia,1991-01-01,19.284953,observado
 Italia,1992-01-01,18.76002,observado
@@ -158,116 +158,119 @@ Italia,2006-01-01,15.572836,observado
 Italia,2007-01-01,15.958166,observado
 Italia,2008-01-01,15.480531,observado
 Italia,2009-01-01,13.657602,observado
-Italia,2010-01-01,14.16308,observado
-Italia,2011-01-01,14.131908,observado
-Italia,2012-01-01,13.758234,observado
-Italia,2013-01-01,13.759348,observado
-Italia,2014-01-01,13.836222,observado
-Italia,2015-01-01,14.262345,observado
-Italia,2016-01-01,14.66386,observado
-Italia,2017-01-01,14.816775,observado
-Italia,2018-01-01,14.948071,observado
-Italia,2019-01-01,14.803282,observado
-Italia,2020-01-01,14.477256,observado
-Italia,2021-01-01,15.365301,observado
-Italia,2022-01-01,15.382254,observado
-Italia,2023-01-01,15.467519,observado
-Italia,2024-01-01,15.083746,observado
-Italia,2025-01-01,15.00159,observado
-Gran Bretaña,1990-01-01,16.573605,observado
-Gran Bretaña,1991-01-01,16.17184,observado
-Gran Bretaña,1992-01-01,15.955172,observado
-Gran Bretaña,1993-01-01,15.593059,observado
-Gran Bretaña,1994-01-01,16.310921,observado
-Gran Bretaña,1995-01-01,15.363876,observado
-Gran Bretaña,1996-01-01,15.161628,observado
-Gran Bretaña,1997-01-01,14.979568,observado
-Gran Bretaña,1998-01-01,14.447589,observado
-Gran Bretaña,1999-01-01,13.84296,observado
-Gran Bretaña,2000-01-01,13.292763,observado
-Gran Bretaña,2001-01-01,12.503238,observado
-Gran Bretaña,2002-01-01,12.06508,observado
-Gran Bretaña,2003-01-01,11.548101,observado
-Gran Bretaña,2004-01-01,10.914724,observado
-Gran Bretaña,2005-01-01,10.561632,observado
-Gran Bretaña,2006-01-01,10.151074,observado
-Gran Bretaña,2007-01-01,9.714518,observado
-Gran Bretaña,2008-01-01,9.621293,observado
-Gran Bretaña,2009-01-01,9.292454,observado
-Gran Bretaña,2010-01-01,9.449271,observado
-Gran Bretaña,2011-01-01,9.326834,observado
-Gran Bretaña,2012-01-01,9.37476,observado
-Gran Bretaña,2013-01-01,9.598104,observado
-Gran Bretaña,2014-01-01,9.440841,observado
-Gran Bretaña,2015-01-01,9.384518,observado
-Gran Bretaña,2016-01-01,9.131689,observado
-Gran Bretaña,2017-01-01,9.042343,observado
-Gran Bretaña,2018-01-01,9.015458,observado
-Gran Bretaña,2019-01-01,8.981514,observado
-Gran Bretaña,2020-01-01,9.081808,observado
-Gran Bretaña,2021-01-01,8.732819,observado
-Gran Bretaña,2022-01-01,7.961335,observado
-Gran Bretaña,2023-01-01,8.223929,observado
-Gran Bretaña,2024-01-01,7.97349,observado
-Gran Bretaña,2025-01-01,7.677588,observado
-Australia,1990-01-01,13.697035,observado
-Australia,1991-01-01,12.486355,observado
-Australia,1992-01-01,12.493542,observado
-Australia,1993-01-01,12.783917,observado
-Australia,1994-01-01,13.102896,observado
-Australia,1995-01-01,13.023788,observado
-Australia,1996-01-01,12.655841,observado
-Australia,1997-01-01,12.188516,observado
-Australia,1998-01-01,12.347756,observado
-Australia,1999-01-01,11.847646,observado
-Australia,2000-01-01,11.42484,observado
-Australia,2001-01-01,10.805148,observado
-Australia,2002-01-01,10.409867,observado
-Australia,2003-01-01,10.721318,observado
-Australia,2004-01-01,10.760615,observado
-Australia,2005-01-01,10.168621,observado
-Australia,2006-01-01,9.670441,observado
-Australia,2007-01-01,9.103107,observado
-Australia,2008-01-01,9.0069,observado
-Australia,2009-01-01,8.333208,observado
-Australia,2010-01-01,7.876169,observado
-Australia,2011-01-01,7.250009,observado
-Australia,2012-01-01,6.908726,observado
-Australia,2013-01-01,6.474758,observado
-Australia,2014-01-01,6.237001,observado
-Australia,2015-01-01,6.161872,observado
-Australia,2016-01-01,5.936287,observado
-Australia,2017-01-01,5.637071,observado
-Australia,2018-01-01,5.580258,observado
-Australia,2019-01-01,5.451709,observado
-Australia,2020-01-01,5.50481,observado
-Australia,2021-01-01,5.430213,observado
-Australia,2022-01-01,5.288754,observado
-Australia,2023-01-01,5.269356,observado
-Australia,2024-01-01,5.37633,observado
-Australia,2025-01-01,5.317146,observado
-EE.UU.,1997-01-01,16.087182,observado
-EE.UU.,1998-01-01,15.774327,observado
-EE.UU.,1999-01-01,15.459071,observado
-EE.UU.,2000-01-01,15.115069,observado
-EE.UU.,2001-01-01,13.91931,observado
-EE.UU.,2002-01-01,13.452884,observado
-EE.UU.,2003-01-01,13.316503,observado
-EE.UU.,2004-01-01,13.174178,observado
-EE.UU.,2005-01-01,12.983322,observado
-EE.UU.,2006-01-01,12.990726,observado
-EE.UU.,2007-01-01,12.769756,observado
-EE.UU.,2008-01-01,12.216727,observado
-EE.UU.,2009-01-01,11.698788,observado
-EE.UU.,2010-01-01,11.90608,observado
-EE.UU.,2011-01-01,11.947244,observado
-EE.UU.,2012-01-01,11.857562,observado
-EE.UU.,2013-01-01,11.771913,observado
-EE.UU.,2014-01-01,11.617442,observado
-EE.UU.,2015-01-01,11.605581,observado
-EE.UU.,2016-01-01,11.158103,observado
-EE.UU.,2017-01-01,11.181491,observado
-EE.UU.,2018-01-01,11.280249,observado
-EE.UU.,2019-01-01,10.976408,observado
-EE.UU.,2020-01-01,10.472524,observado
-EE.UU.,2021-01-01,10.525031,observado
+Italia,2010-01-01,14.14052,observado
+Italia,2011-01-01,14.127792,observado
+Italia,2012-01-01,13.751595,observado
+Italia,2013-01-01,13.7474,observado
+Italia,2014-01-01,13.817766,observado
+Italia,2015-01-01,14.242278,observado
+Italia,2016-01-01,14.650204,observado
+Italia,2017-01-01,14.812428,observado
+Italia,2018-01-01,14.943031,observado
+Italia,2019-01-01,14.789696,observado
+Italia,2020-01-01,14.446565,observado
+Italia,2021-01-01,15.351905,observado
+Italia,2022-01-01,15.335302,observado
+Italia,2023-01-01,15.457048,observado
+Italia,2024-01-01,14.972636,observado
+Italia,2025-01-01,14.955533,observado
+Gran Bretaña,1990-01-01,16.527928,observado
+Gran Bretaña,1991-01-01,16.127271,observado
+Gran Bretaña,1992-01-01,15.911199,observado
+Gran Bretaña,1993-01-01,15.550084,observado
+Gran Bretaña,1994-01-01,16.265968,observado
+Gran Bretaña,1995-01-01,15.385076,observado
+Gran Bretaña,1996-01-01,15.180999,observado
+Gran Bretaña,1997-01-01,14.994105,observado
+Gran Bretaña,1998-01-01,14.490385,observado
+Gran Bretaña,1999-01-01,13.876354,observado
+Gran Bretaña,2000-01-01,13.349364,observado
+Gran Bretaña,2001-01-01,12.548446,observado
+Gran Bretaña,2002-01-01,12.101706,observado
+Gran Bretaña,2003-01-01,11.586476,observado
+Gran Bretaña,2004-01-01,10.943657,observado
+Gran Bretaña,2005-01-01,10.608443,observado
+Gran Bretaña,2006-01-01,10.178202,observado
+Gran Bretaña,2007-01-01,9.689969,observado
+Gran Bretaña,2008-01-01,9.624568,observado
+Gran Bretaña,2009-01-01,9.24614,observado
+Gran Bretaña,2010-01-01,9.362943,observado
+Gran Bretaña,2011-01-01,9.254533,observado
+Gran Bretaña,2012-01-01,9.283938,observado
+Gran Bretaña,2013-01-01,9.436434,observado
+Gran Bretaña,2014-01-01,9.222341,observado
+Gran Bretaña,2015-01-01,9.182029,observado
+Gran Bretaña,2016-01-01,8.890554,observado
+Gran Bretaña,2017-01-01,8.714808,observado
+Gran Bretaña,2018-01-01,8.633927,observado
+Gran Bretaña,2019-01-01,8.580417,observado
+Gran Bretaña,2020-01-01,8.703545,observado
+Gran Bretaña,2021-01-01,8.325921,observado
+Gran Bretaña,2022-01-01,7.446665,observado
+Gran Bretaña,2023-01-01,7.858639,observado
+Gran Bretaña,2024-01-01,7.806847,observado
+Gran Bretaña,2025-01-01,7.665653,observado
+Australia,1990-01-01,13.654948,observado
+Australia,1991-01-01,12.445418,observado
+Australia,1992-01-01,12.450422,observado
+Australia,1993-01-01,12.740699,observado
+Australia,1994-01-01,13.058602,observado
+Australia,1995-01-01,12.975665,observado
+Australia,1996-01-01,12.619127,observado
+Australia,1997-01-01,12.16521,observado
+Australia,1998-01-01,12.333105,observado
+Australia,1999-01-01,11.836332,observado
+Australia,2000-01-01,11.414339,observado
+Australia,2001-01-01,10.794102,observado
+Australia,2002-01-01,10.391883,observado
+Australia,2003-01-01,10.703971,observado
+Australia,2004-01-01,10.738967,observado
+Australia,2005-01-01,10.14502,observado
+Australia,2006-01-01,9.649567,observado
+Australia,2007-01-01,9.08382,observado
+Australia,2008-01-01,8.985406,observado
+Australia,2009-01-01,8.307832,observado
+Australia,2010-01-01,7.854309,observado
+Australia,2011-01-01,7.227695,observado
+Australia,2012-01-01,6.881706,observado
+Australia,2013-01-01,6.453255,observado
+Australia,2014-01-01,6.216402,observado
+Australia,2015-01-01,6.12845,observado
+Australia,2016-01-01,5.901328,observado
+Australia,2017-01-01,5.60525,observado
+Australia,2018-01-01,5.546115,observado
+Australia,2019-01-01,5.4271,observado
+Australia,2020-01-01,5.468394,observado
+Australia,2021-01-01,5.396658,observado
+Australia,2022-01-01,5.258475,observado
+Australia,2023-01-01,5.229899,observado
+Australia,2024-01-01,5.343337,observado
+Australia,2025-01-01,5.259553,observado
+EE.UU.,1997-01-01,16.047119,observado
+EE.UU.,1998-01-01,15.731643,observado
+EE.UU.,1999-01-01,15.417646,observado
+EE.UU.,2000-01-01,15.0706,observado
+EE.UU.,2001-01-01,13.876109,observado
+EE.UU.,2002-01-01,13.40512,observado
+EE.UU.,2003-01-01,13.270952,observado
+EE.UU.,2004-01-01,13.137466,observado
+EE.UU.,2005-01-01,12.94842,observado
+EE.UU.,2006-01-01,12.959352,observado
+EE.UU.,2007-01-01,12.739401,observado
+EE.UU.,2008-01-01,12.166261,observado
+EE.UU.,2009-01-01,11.638708,observado
+EE.UU.,2010-01-01,11.798415,observado
+EE.UU.,2011-01-01,11.845268,observado
+EE.UU.,2012-01-01,11.740209,observado
+EE.UU.,2013-01-01,11.58632,observado
+EE.UU.,2014-01-01,11.352648,observado
+EE.UU.,2015-01-01,11.268641,observado
+EE.UU.,2016-01-01,10.796593,observado
+EE.UU.,2017-01-01,10.729549,observado
+EE.UU.,2018-01-01,10.933693,observado
+EE.UU.,2019-01-01,10.530789,observado
+EE.UU.,2020-01-01,10.103446,observado
+EE.UU.,2021-01-01,10.188258,observado
+EE.UU.,2022-01-01,10.251351,observado
+EE.UU.,2023-01-01,10.157375,observado
+EE.UU.,2024-01-01,9.883128,observado
