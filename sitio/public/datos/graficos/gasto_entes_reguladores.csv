@@ -309,6 +309,7 @@ serie,fecha,valor,tramo
 "ENACOM y antecesores (CNC, COMFER, AFSCA)",2026-08-01,6365.455337,observado
 "ENACOM y antecesores (CNC, COMFER, AFSCA)",2026-09-01,6926.765168,observado
 "ENACOM y antecesores (CNC, COMFER, AFSCA)",2026-10-01,5168.739396,observado
+"ENACOM y antecesores (CNC, COMFER, AFSCA)",2026-11-01,5360.535434,observado
 ENRE y ENARGAS (fusionados en 2026),2001-01-01,4631.034107,observado
 ENRE y ENARGAS (fusionados en 2026),2001-02-01,4986.505548,observado
 ENRE y ENARGAS (fusionados en 2026),2001-03-01,6506.49706,observado
@@ -619,6 +620,7 @@ ENRE y ENARGAS (fusionados en 2026),2026-07-01,7294.970283,observado
 ENRE y ENARGAS (fusionados en 2026),2026-08-01,8801.558073,observado
 ENRE y ENARGAS (fusionados en 2026),2026-09-01,8202.874707,observado
 ENRE y ENARGAS (fusionados en 2026),2026-10-01,5402.780303,observado
+ENRE y ENARGAS (fusionados en 2026),2026-11-01,9630.936487,observado
 CNRT (transporte),2001-01-01,239.71637,observado
 CNRT (transporte),2001-02-01,2240.450595,observado
 CNRT (transporte),2001-03-01,3710.301531,observado
@@ -929,6 +931,7 @@ CNRT (transporte),2026-07-01,4128.454166,observado
 CNRT (transporte),2026-08-01,3354.242791,observado
 CNRT (transporte),2026-09-01,6702.193924,observado
 CNRT (transporte),2026-10-01,3298.446837,observado
+CNRT (transporte),2026-11-01,3237.42817,observado
 ANAC (aviación civil),2009-06-01,0.0,observado
 ANAC (aviación civil),2009-07-01,0.0,observado
 ANAC (aviación civil),2009-08-01,0.0,observado
@@ -1138,3 +1141,4 @@ ANAC (aviación civil),2026-07-01,5436.621065,observado
 ANAC (aviación civil),2026-08-01,6553.791096,observado
 ANAC (aviación civil),2026-09-01,7451.716863,observado
 ANAC (aviación civil),2026-10-01,4646.256699,observado
+ANAC (aviación civil),2026-11-01,3685.573882,observado

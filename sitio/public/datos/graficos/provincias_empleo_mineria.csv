@@ -89,6 +89,7 @@ San Juan,2025-04-01,2044.0,observado
 San Juan,2025-07-01,2029.0,observado
 San Juan,2025-10-01,2132.0,observado
 San Juan,2026-01-01,2272.0,observado
+San Juan,2026-04-01,2251.0,observado
 Santa Cruz,1996-01-01,1241.0,observado
 Santa Cruz,1996-04-01,1343.0,observado
 Santa Cruz,1996-07-01,1231.0,observado
@@ -209,7 +210,8 @@ Santa Cruz,2025-01-01,4660.0,observado
 Santa Cruz,2025-04-01,4738.0,observado
 Santa Cruz,2025-07-01,4829.0,observado
 Santa Cruz,2025-10-01,4833.0,observado
-Santa Cruz,2026-01-01,4862.0,observado
+Santa Cruz,2026-01-01,4864.0,observado
+Santa Cruz,2026-04-01,4900.0,observado
 Catamarca,2008-01-01,1359.0,observado
 Catamarca,2008-04-01,1395.0,observado
 Catamarca,2008-07-01,1436.0,observado
@@ -229,6 +231,7 @@ Catamarca,2025-04-01,936.0,observado
 Catamarca,2025-07-01,1004.0,observado
 Catamarca,2025-10-01,1144.0,observado
 Catamarca,2026-01-01,1169.0,observado
+Catamarca,2026-04-01,1238.0,observado
 Jujuy,1997-01-01,699.0,observado
 Jujuy,1997-04-01,691.0,observado
 Jujuy,1997-07-01,698.0,observado
@@ -322,6 +325,7 @@ Jujuy,2025-04-01,2005.0,observado
 Jujuy,2025-07-01,1966.0,observado
 Jujuy,2025-10-01,1956.0,observado
 Jujuy,2026-01-01,1968.0,observado
+Jujuy,2026-04-01,2023.0,observado
 Salta,1996-01-01,10.0,observado
 Salta,1996-04-01,11.0,observado
 Salta,1996-07-01,12.0,observado
@@ -394,4 +398,5 @@ Salta,2025-01-01,614.0,observado
 Salta,2025-04-01,655.0,observado
 Salta,2025-07-01,741.0,observado
 Salta,2025-10-01,769.0,observado
-Salta,2026-01-01,768.0,observado
+Salta,2026-01-01,775.0,observado
+Salta,2026-04-01,792.0,observado

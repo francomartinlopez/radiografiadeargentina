@@ -103,23 +103,24 @@ Neuquén,2021-01-01,19303.0,observado
 Neuquén,2021-04-01,19919.0,observado
 Neuquén,2021-07-01,20326.0,observado
 Neuquén,2021-10-01,20673.0,observado
-Neuquén,2022-01-01,21093.0,observado
-Neuquén,2022-04-01,21653.0,observado
-Neuquén,2022-07-01,22472.0,observado
-Neuquén,2022-10-01,23234.0,observado
-Neuquén,2023-01-01,24336.0,observado
+Neuquén,2022-01-01,21094.0,observado
+Neuquén,2022-04-01,21654.0,observado
+Neuquén,2022-07-01,22468.0,observado
+Neuquén,2022-10-01,23233.0,observado
+Neuquén,2023-01-01,24337.0,observado
 Neuquén,2023-04-01,24942.0,observado
 Neuquén,2023-07-01,25512.0,observado
 Neuquén,2023-10-01,25724.0,observado
 Neuquén,2024-01-01,26277.0,observado
-Neuquén,2024-04-01,26685.0,observado
-Neuquén,2024-07-01,26883.0,observado
-Neuquén,2024-10-01,26528.0,observado
-Neuquén,2025-01-01,26443.0,observado
+Neuquén,2024-04-01,26688.0,observado
+Neuquén,2024-07-01,26887.0,observado
+Neuquén,2024-10-01,26530.0,observado
+Neuquén,2025-01-01,26445.0,observado
 Neuquén,2025-04-01,25902.0,observado
-Neuquén,2025-07-01,25407.0,observado
-Neuquén,2025-10-01,24904.0,observado
-Neuquén,2026-01-01,25154.0,observado
+Neuquén,2025-07-01,25408.0,observado
+Neuquén,2025-10-01,24905.0,observado
+Neuquén,2026-01-01,25161.0,observado
+Neuquén,2026-04-01,25355.0,observado
 Chubut,1996-01-01,3907.0,observado
 Chubut,1996-04-01,3757.0,observado
 Chubut,1996-07-01,3535.0,observado
@@ -241,6 +242,7 @@ Chubut,2025-04-01,10826.0,observado
 Chubut,2025-07-01,10058.0,observado
 Chubut,2025-10-01,9917.0,observado
 Chubut,2026-01-01,9629.0,observado
+Chubut,2026-04-01,9330.0,observado
 Santa Cruz,1996-01-01,3480.0,observado
 Santa Cruz,1996-04-01,4169.0,observado
 Santa Cruz,1996-07-01,3898.0,observado
@@ -362,6 +364,7 @@ Santa Cruz,2025-04-01,6105.0,observado
 Santa Cruz,2025-07-01,5502.0,observado
 Santa Cruz,2025-10-01,5341.0,observado
 Santa Cruz,2026-01-01,5100.0,observado
+Santa Cruz,2026-04-01,4941.0,observado
 Mendoza,1996-01-01,2672.0,observado
 Mendoza,1996-04-01,2868.0,observado
 Mendoza,1996-07-01,2715.0,observado
@@ -482,7 +485,8 @@ Mendoza,2025-01-01,3637.0,observado
 Mendoza,2025-04-01,3669.0,observado
 Mendoza,2025-07-01,3671.0,observado
 Mendoza,2025-10-01,3435.0,observado
-Mendoza,2026-01-01,3338.0,observado
+Mendoza,2026-01-01,3337.0,observado
+Mendoza,2026-04-01,3245.0,observado
 Río Negro,1996-01-01,717.0,observado
 Río Negro,1996-04-01,719.0,observado
 Río Negro,1996-07-01,685.0,observado
@@ -604,6 +608,7 @@ Río Negro,2025-04-01,3225.0,observado
 Río Negro,2025-07-01,3006.0,observado
 Río Negro,2025-10-01,2998.0,observado
 Río Negro,2026-01-01,3106.0,observado
+Río Negro,2026-04-01,3344.0,observado
 Salta,1996-01-01,448.0,observado
 Salta,1996-04-01,442.0,observado
 Salta,1996-07-01,450.0,observado
@@ -714,6 +719,7 @@ Salta,2025-04-01,595.0,observado
 Salta,2025-07-01,586.0,observado
 Salta,2025-10-01,560.0,observado
 Salta,2026-01-01,547.0,observado
+Salta,2026-04-01,538.0,observado
 Tierra del Fuego,1996-01-01,288.0,observado
 Tierra del Fuego,1996-04-01,347.0,observado
 Tierra del Fuego,1996-07-01,359.0,observado
@@ -832,6 +838,7 @@ Tierra del Fuego,2024-07-01,930.0,observado
 Tierra del Fuego,2024-10-01,901.0,observado
 Tierra del Fuego,2025-01-01,860.0,observado
 Tierra del Fuego,2025-04-01,827.0,observado
-Tierra del Fuego,2025-07-01,790.0,observado
+Tierra del Fuego,2025-07-01,789.0,observado
 Tierra del Fuego,2025-10-01,745.0,observado
 Tierra del Fuego,2026-01-01,680.0,observado
+Tierra del Fuego,2026-04-01,617.0,observado

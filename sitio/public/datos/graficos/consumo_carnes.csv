@@ -21,7 +21,8 @@ Vacuna,2019-01-01,47.77,observado
 Vacuna,2020-01-01,51.26,observado
 Vacuna,2021-01-01,44.72,observado
 Vacuna,2022-01-01,46.409996,observado
-Vacuna,2023-01-01,48.989998,observado
+Vacuna,2023-01-01,47.419994,observado
+Vacuna,2024-01-01,47.600006,observado
 Aviar,2001-01-01,26.549402,observado
 Aviar,2002-01-01,18.759903,observado
 Aviar,2003-01-01,19.41768,observado
@@ -44,7 +45,8 @@ Aviar,2019-01-01,44.93,observado
 Aviar,2020-01-01,46.21,observado
 Aviar,2021-01-01,48.32,observado
 Aviar,2022-01-01,48.29999,observado
-Aviar,2023-01-01,46.729996,observado
+Aviar,2023-01-01,47.669994,observado
+Aviar,2024-01-01,47.620007,observado
 Porcina,2001-01-01,7.221834,observado
 Porcina,2002-01-01,4.729554,observado
 Porcina,2003-01-01,5.059467,observado
@@ -67,4 +69,5 @@ Porcina,2019-01-01,14.65,observado
 Porcina,2020-01-01,14.36,observado
 Porcina,2021-01-01,16.05,observado
 Porcina,2022-01-01,17.049997,observado
-Porcina,2023-01-01,17.039999,observado
+Porcina,2023-01-01,17.019999,observado
+Porcina,2024-01-01,17.670002,observado

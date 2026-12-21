@@ -41,6 +41,7 @@ Implementos,2025-07-01,1904.0,observado
 Implementos,2025-10-01,1955.0,observado
 Implementos,2026-01-01,1910.0,observado
 Implementos,2026-04-01,2265.0,observado
+Implementos,2026-07-01,1701.0,observado
 Tractores,2016-01-01,952.0,observado
 Tractores,2016-04-01,1613.0,observado
 Tractores,2016-07-01,2106.0,observado
@@ -83,6 +84,8 @@ Tractores,2025-07-01,1852.0,observado
 Tractores,2025-10-01,1540.0,observado
 Tractores,2026-01-01,937.0,observado
 Tractores,2026-04-01,1467.0,observado
+Tractores,2026-07-01,1151.0,observado
+Tractores,2026-10-01,0.0,observado
 Sembradoras,2016-01-01,176.0,observado
 Sembradoras,2016-04-01,470.0,observado
 Sembradoras,2016-07-01,700.0,observado
@@ -125,6 +128,7 @@ Sembradoras,2025-07-01,548.0,observado
 Sembradoras,2025-10-01,325.0,observado
 Sembradoras,2026-01-01,254.0,observado
 Sembradoras,2026-04-01,616.0,observado
+Sembradoras,2026-07-01,477.0,observado
 Cosechadoras,2016-01-01,276.0,observado
 Cosechadoras,2016-04-01,185.0,observado
 Cosechadoras,2016-07-01,220.0,observado
@@ -167,3 +171,4 @@ Cosechadoras,2025-07-01,183.0,observado
 Cosechadoras,2025-10-01,234.0,observado
 Cosechadoras,2026-01-01,229.0,observado
 Cosechadoras,2026-04-01,229.0,observado
+Cosechadoras,2026-07-01,175.0,observado
